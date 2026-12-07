@@ -27,7 +27,14 @@
     "cup": {
       "targetMl": 74,
       "partialMl": 42,
-      "minimumPurityPct": 97
+      "minimumPurityPct": 97,
+      "detachableInletMl": 22,
+      "graduatedCellsMl": [
+        22,
+        22,
+        30
+      ],
+      "scaleErrorMl": 1
     },
     "bypass": {
       "mlPerSec": [
