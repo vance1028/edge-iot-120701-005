@@ -1,0 +1,121 @@
+{
+  "site": {
+    "line": {
+      "delaySeconds": [
+        7,
+        12
+      ],
+      "residueMl": [
+        12,
+        18
+      ],
+      "steadyFlowMlPerSec": [
+        3,
+        5
+      ]
+    },
+    "lots": {
+      "1": [
+        200,
+        210
+      ],
+      "2": [
+        415,
+        430
+      ]
+    },
+    "cup": {
+      "targetMl": 74,
+      "partialMl": 42,
+      "minimumPurityPct": 97
+    },
+    "bypass": {
+      "mlPerSec": [
+        2,
+        3
+      ],
+      "sampleMl": 14
+    },
+    "deadline": 77
+  },
+  "devices": [
+    {
+      "name": "old-color",
+      "wire": "tcp",
+      "writable": false,
+      "width": 4,
+      "fields": "出口号、平均色值、积分秒数、标尺号",
+      "idle": [
+        1,
+        209,
+        4,
+        1
+      ],
+      "offset": 65524,
+      "maxErrorSeconds": 1
+    },
+    {
+      "name": "spectral",
+      "wire": "http",
+      "writable": false,
+      "width": 5,
+      "fields": "出口号、色值一低高、色值二低高",
+      "idle": [
+        2,
+        295,
+        345,
+        111,
+        145
+      ],
+      "offset": 65531,
+      "maxErrorSeconds": 2
+    },
+    {
+      "name": "pump",
+      "wire": "tcp",
+      "writable": true,
+      "width": 5,
+      "fields": "阀位请求、实际阀位、流速下上界、命令号",
+      "idle": [
+        2,
+        1,
+        3,
+        5,
+        41
+      ],
+      "offset": 2,
+      "maxErrorSeconds": 3
+    },
+    {
+      "name": "scale",
+      "wire": "http",
+      "writable": false,
+      "width": 5,
+      "fields": "杯号、重量毫升等效、出口、装样标志、查验号",
+      "idle": [
+        71,
+        44,
+        1,
+        1,
+        5
+      ],
+      "offset": 9,
+      "maxErrorSeconds": 1
+    },
+    {
+      "name": "bench",
+      "wire": "http",
+      "writable": true,
+      "width": 4,
+      "fields": "试头号、校准批、实领毫升、签收号",
+      "idle": [
+        12,
+        1,
+        44,
+        55
+      ],
+      "offset": 16,
+      "maxErrorSeconds": 2
+    }
+  ]
+}

@@ -1,0 +1,198 @@
+{
+  "events": [
+    {
+      "reference": 7,
+      "received": 8,
+      "device": "old-color",
+      "boot": 1,
+      "sequence": 1,
+      "clock": 65531,
+      "values": [
+        1,
+        209,
+        4,
+        1
+      ]
+    },
+    {
+      "reference": 14,
+      "received": 15,
+      "device": "scale",
+      "boot": 1,
+      "sequence": 1,
+      "clock": 23,
+      "values": [
+        71,
+        44,
+        1,
+        1,
+        5
+      ]
+    },
+    {
+      "reference": 19,
+      "received": 20,
+      "device": "bench",
+      "boot": 1,
+      "sequence": 1,
+      "clock": 35,
+      "values": [
+        12,
+        1,
+        44,
+        55
+      ]
+    },
+    {
+      "reference": 28,
+      "received": 29,
+      "device": "pump",
+      "boot": 1,
+      "sequence": 1,
+      "clock": 30,
+      "values": [
+        2,
+        1,
+        3,
+        5,
+        41
+      ]
+    },
+    {
+      "reference": 37,
+      "received": 38,
+      "device": "spectral",
+      "boot": 1,
+      "sequence": 1,
+      "clock": 32,
+      "values": [
+        2,
+        295,
+        345,
+        111,
+        145
+      ]
+    },
+    {
+      "reference": 44,
+      "received": 46,
+      "device": "pump",
+      "boot": 1,
+      "sequence": 2,
+      "clock": 46,
+      "values": [
+        2,
+        2,
+        3,
+        5,
+        41
+      ]
+    },
+    {
+      "reference": 51,
+      "received": 53,
+      "device": "scale",
+      "boot": 1,
+      "sequence": 2,
+      "clock": 60,
+      "values": [
+        72,
+        41,
+        2,
+        1,
+        6
+      ]
+    },
+    {
+      "reference": 58,
+      "received": 60,
+      "device": "spectral",
+      "boot": 1,
+      "sequence": 2,
+      "clock": 53,
+      "values": [
+        2,
+        419,
+        426,
+        173,
+        180
+      ]
+    },
+    {
+      "reference": 65,
+      "received": 65,
+      "device": "scale",
+      "boot": 1,
+      "sequence": 3,
+      "clock": 74,
+      "values": [
+        72,
+        64,
+        2,
+        1,
+        7
+      ]
+    },
+    {
+      "reference": 79,
+      "received": 81,
+      "device": "old-color",
+      "boot": 1,
+      "sequence": 2,
+      "clock": 67,
+      "values": [
+        2,
+        424,
+        4,
+        2
+      ]
+    },
+    {
+      "reference": 19,
+      "received": 87,
+      "device": "bench",
+      "boot": 1,
+      "sequence": 1,
+      "clock": 35,
+      "values": [
+        12,
+        1,
+        44,
+        55
+      ],
+      "relay": "backhaul"
+    }
+  ],
+  "orders": [
+    {
+      "id": "old",
+      "at": 12,
+      "lot": 1,
+      "cup": 71,
+      "requiredMl": 42
+    },
+    {
+      "id": "swap",
+      "at": 22,
+      "from": 1,
+      "to": 2
+    },
+    {
+      "id": "collect",
+      "at": 31,
+      "lot": 2,
+      "cup": 72,
+      "acceptedMl": [
+        42,
+        74
+      ],
+      "latest": 77
+    },
+    {
+      "id": "head-13",
+      "at": 68,
+      "head": 13,
+      "requestedScale": 2
+    }
+  ]
+}
