@@ -34,7 +34,8 @@
         22,
         30
       ],
-      "scaleErrorMl": 1
+      "scaleErrorMl": 1,
+      "holdLimitSeconds": 30
     },
     "bypass": {
       "mlPerSec": [
